@@ -1,0 +1,2 @@
+# Optional: more reliable core/memory readings. The tool works without it.
+psutil>=5.9

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spec-inspector"
+version = "0.1.0"
+description = "Check your computer's hardware and get local AI model recommendations with setup guides."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+accurate = ["psutil>=5.9"]
+
+[project.scripts]
+spec-inspector = "spec_inspector.__main__:main"
+
+[tool.setuptools]
+packages = ["spec_inspector"]
+
+[tool.setuptools.package-data]
+spec_inspector = ["catalog.json"]
